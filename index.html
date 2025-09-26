@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ansh - Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-brand">
+          <i class="fas fa-code"></i>
+          <span>Ansh</span>
+        </div>
+        <div class="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#tech-stack" class="nav-link">Tech Stack</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#blog" class="nav-link">Blog</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Hi, I'm Ansh</h1>
+        <p>
+          A passionate developer specializing in Flutter mobile development and
+          full-stack web applications. I love creating innovative solutions and
+          sharing knowledge through technical blogs.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-illustration">
+          <i class="fas fa-mobile-alt"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">
+          Here are some of the projects I've worked on, showcasing my skills and
+          expertise in various technologies.
+        </p>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-category="flutter">Flutter</button>
+          <button class="filter-btn" data-category="web">
+            Web Development
+          </button>
+          <button class="filter-btn" data-category="backend">Backend</button>
+          <button class="filter-btn" data-category="mobile">Mobile</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Projects will be dynamically loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="tech-stack-section">
+      <div class="container">
+        <h2 class="section-title">Tech Stack</h2>
+        <p class="section-subtitle">
+          Technologies and tools I work with to bring ideas to life.
+        </p>
+
+        <div class="tech-categories">
+          <div class="tech-category">
+            <h3>Mobile Development</h3>
+            <div class="tech-items" id="mobile-tech">
+              <!-- Mobile technologies will be loaded here -->
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <h3>Frontend Development</h3>
+            <div class="tech-items" id="frontend-tech">
+              <!-- Frontend technologies will be loaded here -->
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <h3>Backend Development</h3>
+            <div class="tech-items" id="backend-tech">
+              <!-- Backend technologies will be loaded here -->
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <h3>Tools & Others</h3>
+            <div class="tech-items" id="tools-tech">
+              <!-- Tools and other technologies will be loaded here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <p class="section-subtitle">
+          My professional journey and key achievements.
+        </p>
+
+        <div class="timeline" id="experienceTimeline">
+          <!-- Experience items will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <h2 class="section-title">Flutter Blog</h2>
+        <p class="section-subtitle">
+          Sharing my knowledge and insights about Flutter development and mobile
+          app creation.
+        </p>
+
+        <div class="blog-grid" id="blogGrid">
+          <!-- Blog posts will be loaded here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+              I'm a passionate developer with a strong focus on Flutter mobile
+              development and full-stack web applications. With experience in
+              creating cross-platform mobile apps and modern web solutions, I
+              enjoy turning complex problems into simple, beautiful, and
+              intuitive applications.
+            </p>
+            <p>
+              When I'm not coding, you can find me writing technical blogs about
+              Flutter development, exploring new technologies, or contributing
+              to open-source projects. I believe in continuous learning and
+              sharing knowledge with the developer community.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <h3>3+</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat">
+                <h3>15+</h3>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat">
+                <h3>10+</h3>
+                <p>Blog Posts</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <div class="about-illustration">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>ansh@example.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+1 (555) 123-4567</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Your City, Country</span>
+            </div>
+          </div>
+          <form class="contact-form">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <i class="fas fa-code"></i>
+            <span>Ansh</span>
+          </div>
+          <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#tech-stack">Tech Stack</a>
+            <a href="#experience">Experience</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-medium"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Ansh. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div id="projectModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="modalBody">
+          <!-- Project details will be loaded here -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
